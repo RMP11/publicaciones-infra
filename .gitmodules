@@ -1,7 +1,3 @@
-[submodule "publicaciones.backend"]
-	path = publicaciones.backend
-	url = https://github.com/RMP11/publicaciones.backend.git
-	branch = develop
 [submodule "publicaciones.frontend"]
 	path = publicaciones.frontend
 	url = https://github.com/RMP11/publicaciones.frontend.git
