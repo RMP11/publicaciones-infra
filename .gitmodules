@@ -6,3 +6,7 @@
 	path = publicaciones.backend
 	url = https://github.com/RMP11/publicaciones.backend.git
 	branch = develop
+[submodule "ms-cupones"]
+	path = ms-cupones
+	url = https://github.com/RMP11/ms-cupones.git
+	branch = develop
